@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-21
+
 ### Added
 
 - Convert PDF, PowerPoint, HEIC and common image files to JPEG or PNG.
